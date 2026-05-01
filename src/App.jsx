@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import About from "./pages/about";
-import Home from "./pages/home";
+import About from './pages/About.jsx'
+import Home from './pages/Home.jsx'
 import Products from "./pages/Products";
 import Gallery from "./pages/Gallery";
 import Career from "./pages/Career";
